@@ -1,0 +1,101 @@
+{
+  "title": "Finance Short 60s",
+  "aspect": "9:16",
+  "duration_s": 60,
+  "style": "comic-pop-finance",
+  "safe_area": {
+    "rule": "central-60-height",
+    "x_pct": [
+      8,
+      92
+    ],
+    "y_pct": [
+      20,
+      80
+    ]
+  },
+  "captions": {
+    "burned_in": true,
+    "max_lines": 2
+  },
+  "loudness_lufs": -14,
+  "shots": [
+    {
+      "shot_id": "number-first-hook",
+      "start_s": 0,
+      "end_s": 4,
+      "on_screen_text": "One number",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "character-shock-reaction",
+      "start_s": 4,
+      "end_s": 8,
+      "on_screen_text": "Wait, what?",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "speech-bubble-argument",
+      "start_s": 8,
+      "end_s": 14,
+      "on_screen_text": "Two views argue",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "receipt-build",
+      "start_s": 14,
+      "end_s": 22,
+      "on_screen_text": "The bill, line by line",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "counter-with-context",
+      "start_s": 22,
+      "end_s": 28,
+      "on_screen_text": "What it really costs",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "bar-race-verdict",
+      "start_s": 28,
+      "end_s": 34,
+      "on_screen_text": "Option A vs B",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "cost-of-waiting",
+      "start_s": 34,
+      "end_s": 40,
+      "on_screen_text": "Waiting costs more",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "list-build-stagger",
+      "start_s": 40,
+      "end_s": 46,
+      "on_screen_text": "Three moves",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "panel-punchline",
+      "start_s": 46,
+      "end_s": 52,
+      "on_screen_text": "The punchline",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "share-worthy-summary",
+      "start_s": 52,
+      "end_s": 56,
+      "on_screen_text": "Send this to a friend",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "loop-back-ending",
+      "start_s": 56,
+      "end_s": 60,
+      "on_screen_text": "Back to the number",
+      "voiceover": ""
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Product Promo 36s",
+  "aspect": "16:9",
+  "duration_s": 36,
+  "style": "clean-product-light",
+  "safe_area": {
+    "rule": "title-safe-5pct",
+    "x_pct": [
+      8,
+      92
+    ],
+    "y_pct": [
+      5,
+      95
+    ]
+  },
+  "captions": {
+    "burned_in": true,
+    "max_lines": 2
+  },
+  "loudness_lufs": -14,
+  "shots": [
+    {
+      "shot_id": "cold-open-question",
+      "start_s": 0,
+      "end_s": 3,
+      "on_screen_text": "Still doing this by hand?",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "before-state-freeze",
+      "start_s": 3,
+      "end_s": 6,
+      "on_screen_text": "The old way",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "silhouette-lift-reveal",
+      "start_s": 6,
+      "end_s": 10,
+      "on_screen_text": "Meet the product",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "parts-fly-home",
+      "start_s": 10,
+      "end_s": 14,
+      "on_screen_text": "Built from three parts",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "cursor-guided-tour",
+      "start_s": 14,
+      "end_s": 19,
+      "on_screen_text": "One flow, start to finish",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "toggle-flip-proof",
+      "start_s": 19,
+      "end_s": 22,
+      "on_screen_text": "Flip it. Done.",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "bar-race-verdict",
+      "start_s": 22,
+      "end_s": 26,
+      "on_screen_text": "2x faster, measured",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "testimonial-name-card",
+      "start_s": 26,
+      "end_s": 30,
+      "on_screen_text": "A real customer quote",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "one-action-cta",
+      "start_s": 30,
+      "end_s": 33,
+      "on_screen_text": "Try it free",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "logo-lockup-hold",
+      "start_s": 33,
+      "end_s": 36,
+      "on_screen_text": "Logo and tagline",
+      "voiceover": ""
+    }
+  ]
+}

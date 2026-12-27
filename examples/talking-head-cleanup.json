@@ -1,0 +1,66 @@
+{
+  "title": "Talking Head Cleanup 45s",
+  "aspect": "16:9",
+  "duration_s": 45,
+  "style": "warm-creator",
+  "safe_area": {
+    "rule": "title-safe-5pct",
+    "x_pct": [
+      8,
+      92
+    ],
+    "y_pct": [
+      5,
+      95
+    ]
+  },
+  "captions": {
+    "burned_in": true,
+    "max_lines": 2
+  },
+  "loudness_lufs": -14,
+  "shots": [
+    {
+      "shot_id": "clean-cut-intro",
+      "start_s": 0,
+      "end_s": 6,
+      "on_screen_text": "Hook line, lower third",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "jump-cut-punch",
+      "start_s": 6,
+      "end_s": 16,
+      "on_screen_text": "Tightened explanation",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "b-roll-over-voice",
+      "start_s": 16,
+      "end_s": 26,
+      "on_screen_text": "Claim covered by footage",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "quote-pull-card",
+      "start_s": 26,
+      "end_s": 32,
+      "on_screen_text": "Best sentence pulled",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "source-citation-card",
+      "start_s": 32,
+      "end_s": 37,
+      "on_screen_text": "Source and date on screen",
+      "voiceover": ""
+    },
+    {
+      "shot_id": "next-video-bridge",
+      "start_s": 37,
+      "end_s": 45,
+      "on_screen_text": "Next question",
+      "voiceover": ""
+    }
+  ]
+}

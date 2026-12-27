@@ -1,0 +1,86 @@
+{
+  "title": "Product Promo 36s",
+  "fps": 30,
+  "timeline": [
+    {
+      "track": "V1",
+      "shot_id": "cold-open-question",
+      "start_s": 0,
+      "end_s": 3,
+      "transition_in": "hard cut"
+    },
+    {
+      "track": "V1",
+      "shot_id": "before-state-freeze",
+      "start_s": 3,
+      "end_s": 6,
+      "transition_in": "hard cut"
+    },
+    {
+      "track": "V1",
+      "shot_id": "silhouette-lift-reveal",
+      "start_s": 6,
+      "end_s": 10,
+      "transition_in": "hard cut"
+    },
+    {
+      "track": "V1",
+      "shot_id": "parts-fly-home",
+      "start_s": 10,
+      "end_s": 14,
+      "transition_in": "hard cut"
+    },
+    {
+      "track": "V1",
+      "shot_id": "cursor-guided-tour",
+      "start_s": 14,
+      "end_s": 19,
+      "transition_in": "hard cut"
+    },
+    {
+      "track": "V1",
+      "shot_id": "toggle-flip-proof",
+      "start_s": 19,
+      "end_s": 22,
+      "transition_in": "hard cut"
+    },
+    {
+      "track": "V1",
+      "shot_id": "bar-race-verdict",
+      "start_s": 22,
+      "end_s": 26,
+      "transition_in": "hard cut"
+    },
+    {
+      "track": "V1",
+      "shot_id": "testimonial-name-card",
+      "start_s": 26,
+      "end_s": 30,
+      "transition_in": "hard cut"
+    },
+    {
+      "track": "V1",
+      "shot_id": "one-action-cta",
+      "start_s": 30,
+      "end_s": 33,
+      "transition_in": "hard cut"
+    },
+    {
+      "track": "V1",
+      "shot_id": "logo-lockup-hold",
+      "start_s": 33,
+      "end_s": 36,
+      "transition_in": "hard cut"
+    }
+  ],
+  "audio": {
+    "voiceover": "vo.wav",
+    "music": "bed.mp3",
+    "music_duck_db": -12,
+    "loudness_lufs": -14
+  },
+  "captions": {
+    "file": "captions.srt",
+    "burned_in": true
+  }
+}

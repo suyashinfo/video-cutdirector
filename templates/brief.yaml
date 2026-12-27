@@ -1,0 +1,22 @@
+# Video CutDirector brief - fill every field before planning shots.
+title: "Launch film"
+goal: promo            # promo | finance-short | talking-head | explainer | long-form
+audience: "Who must care in the first 3 seconds"
+single_message: "The one sentence the viewer repeats afterwards"
+aspect: "16:9"         # 16:9 | 9:16 | 4:5 | 1:1
+duration_s: 36
+style: clean-product-light   # an id from catalog/styles.json
+hook: "Question, number, myth, or before-state that opens the video"
+proof:
+  - "Verified number or demo, with its source"
+  - "Testimonial or citation you are allowed to use"
+call_to_action: "Exactly one action"
+assets:
+  footage: []
+  voiceover: ""
+  music: ""
+  logo: ""
+constraints:
+  captions: burned-in
+  loudness_lufs: -14
+  safe_area: "9:16 central 60% height; 16:9 title-safe 5%"

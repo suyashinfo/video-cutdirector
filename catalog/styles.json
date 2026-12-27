@@ -1,0 +1,276 @@
+{
+  "version": "1.0.0",
+  "count": 18,
+  "styles": [
+    {
+      "id": "clean-product-light",
+      "name": "Clean Product Light",
+      "palette": [
+        "#FFFFFF",
+        "#111827",
+        "#2563EB",
+        "#F59E0B"
+      ],
+      "typography": "Inter-like geometric sans, tight tracking",
+      "motion_rules": "Calm springs, generous holds",
+      "audio_rules": "Soft clicks, no hype music",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "midnight-launch",
+      "name": "Midnight Launch",
+      "palette": [
+        "#0B1020",
+        "#F8FAFC",
+        "#38BDF8",
+        "#A78BFA"
+      ],
+      "typography": "Bold grotesk, uppercase kickers",
+      "motion_rules": "Slow pushes, glow accents",
+      "audio_rules": "Deep pulse, sparse piano",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "comic-pop-finance",
+      "name": "Comic Pop Finance",
+      "palette": [
+        "#FFF7E6",
+        "#14213D",
+        "#E63946",
+        "#FFC300"
+      ],
+      "typography": "Chunky display, outlined pop words",
+      "motion_rules": "Fast pops every 0.5-1.5s, squash settle",
+      "audio_rules": "Buzz/pop per pop, expressive voice",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "editorial-paper",
+      "name": "Editorial Paper",
+      "palette": [
+        "#FAF6EF",
+        "#1F2937",
+        "#B45309",
+        "#065F46"
+      ],
+      "typography": "Serif headlines, mono captions",
+      "motion_rules": "Type-on, marker strokes, page turns",
+      "audio_rules": "Paper, pen, quiet room",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "terminal-builder",
+      "name": "Terminal Builder",
+      "palette": [
+        "#0D1117",
+        "#E6EDF3",
+        "#3FB950",
+        "#58A6FF"
+      ],
+      "typography": "Monospace everything",
+      "motion_rules": "Typing, line-by-line output",
+      "audio_rules": "Key taps, success chime",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "warm-creator",
+      "name": "Warm Creator",
+      "palette": [
+        "#FFF1E6",
+        "#3B2314",
+        "#E76F51",
+        "#2A9D8F"
+      ],
+      "typography": "Rounded sans, sentence case",
+      "motion_rules": "Handheld energy, jump cuts",
+      "audio_rules": "Natural voice, light ukulele bed",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "data-newsroom",
+      "name": "Data Newsroom",
+      "palette": [
+        "#F8FAFC",
+        "#0F172A",
+        "#DC2626",
+        "#0369A1"
+      ],
+      "typography": "Condensed headlines, tabular numbers",
+      "motion_rules": "Chart draws, annotation arrows",
+      "audio_rules": "Newsroom bed, data ticks",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "neon-arcade",
+      "name": "Neon Arcade",
+      "palette": [
+        "#12002F",
+        "#FFFFFF",
+        "#FF2E97",
+        "#00E5FF"
+      ],
+      "typography": "Retro display, chrome accents",
+      "motion_rules": "Beat cuts, flash frames",
+      "audio_rules": "Synth stabs, coin sounds",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "minimal-luxury",
+      "name": "Minimal Luxury",
+      "palette": [
+        "#F5F0E8",
+        "#111111",
+        "#B08D57",
+        "#FFFFFF"
+      ],
+      "typography": "Elegant serif, wide letterspacing",
+      "motion_rules": "Very slow fades, long holds",
+      "audio_rules": "Silence, single piano notes",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "classroom-whiteboard",
+      "name": "Classroom Whiteboard",
+      "palette": [
+        "#FFFFFF",
+        "#1E3A8A",
+        "#DC2626",
+        "#111827"
+      ],
+      "typography": "Handwritten marker style",
+      "motion_rules": "Draw-on diagrams, underlines",
+      "audio_rules": "Marker squeaks, teacher voice",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "sports-broadcast",
+      "name": "Sports Broadcast",
+      "palette": [
+        "#0A1F44",
+        "#FFFFFF",
+        "#FFD60A",
+        "#00B4D8"
+      ],
+      "typography": "Italic condensed, score bugs",
+      "motion_rules": "Whip pans, stat slams",
+      "audio_rules": "Crowd bed, whistle accents",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "documentary-calm",
+      "name": "Documentary Calm",
+      "palette": [
+        "#EDEAE3",
+        "#222222",
+        "#6B705C",
+        "#CB997E"
+      ],
+      "typography": "Humanist sans, small captions",
+      "motion_rules": "Slow dolly, rack focus",
+      "audio_rules": "Field ambience, sparse strings",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "app-store-bright",
+      "name": "App Store Bright",
+      "palette": [
+        "#FFFFFF",
+        "#000000",
+        "#007AFF",
+        "#34C759"
+      ],
+      "typography": "System sans, big tap targets",
+      "motion_rules": "Cursor tours, toggle flips",
+      "audio_rules": "UI clicks, confirm tones",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "retro-vhs",
+      "name": "Retro VHS",
+      "palette": [
+        "#1A1A2E",
+        "#F5F5F5",
+        "#FF6B9D",
+        "#4ECDC4"
+      ],
+      "typography": "Pixel display, scanlines",
+      "motion_rules": "Tracking glitches, date stamps",
+      "audio_rules": "Tape hiss, synthwave bed",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "finance-terminal-dark",
+      "name": "Finance Terminal Dark",
+      "palette": [
+        "#0A0E14",
+        "#E5E7EB",
+        "#22C55E",
+        "#EF4444"
+      ],
+      "typography": "Tabular mono numbers",
+      "motion_rules": "Ticker crawls, bar races",
+      "audio_rules": "Market bell, tick sounds",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "kids-learning",
+      "name": "Kids Learning",
+      "palette": [
+        "#FFF9DB",
+        "#333333",
+        "#FF6B6B",
+        "#4D96FF"
+      ],
+      "typography": "Rounded chunky type",
+      "motion_rules": "Bouncy springs, singalong captions",
+      "audio_rules": "Xylophone pops, cheerful voice",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "corporate-trust",
+      "name": "Corporate Trust",
+      "palette": [
+        "#F1F5F9",
+        "#0F2A44",
+        "#0E7490",
+        "#F59E0B"
+      ],
+      "typography": "Neutral sans, restrained weights",
+      "motion_rules": "Panel builds, logo walls",
+      "audio_rules": "Sober corporate bed, low volume",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    },
+    {
+      "id": "vertical-native",
+      "name": "Vertical Native",
+      "palette": [
+        "#000000",
+        "#FFFFFF",
+        "#FE2C55",
+        "#25F4EE"
+      ],
+      "typography": "Huge captions, central safe band",
+      "motion_rules": "Loop endings, beat cuts",
+      "audio_rules": "Trending-style beat, voice forward",
+      "safe_area": "9:16: key content in central 60% height (y 20-80%, x 8-92%); 16:9: 5% title-safe margin.",
+      "caption_style": "Burned-in captions, max 2 lines, high contrast backing, word-level timing where speech drives the shot."
+    }
+  ]
+}

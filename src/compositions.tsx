@@ -4,22 +4,24 @@ import {theme} from "./theme";
 import {
   BarRace, CaptionBand, CardFan, CharacterPop, ChecklistBuild, CursorTap,
   EndCard, HeroTitle, KineticWords, LogoLockup, NumberCounter, PanelGrid,
-  PhoneFrame, QuoteCard, ReceiptCard, SpeechBubble, SplitCompare, TimelineScrub,
+  PhoneFrame, ReceiptCard, SpeechBubble, SplitCompare, TimelineScrub,
 } from "./shots";
 
-// Promo36: 36s at 30fps = 1080 frames. Mirrors examples/product-promo-36s.json.
+// Promo36: 36s at 30fps = 1080 frames. A promo for Video CutDirector itself;
+// every number shown is a verified repo count (72 shots, 12 categories,
+// 18 styles, 5 skills, 24 components).
 export const Promo36: React.FC = () => (
   <AbsoluteFill style={{background: theme.paper}}>
-    <Sequence from={0} durationInFrames={90}><KineticWords title="Still doing this by hand?" /></Sequence>
-    <Sequence from={90} durationInFrames={90}><SplitCompare items={["The old way", "The new way"]} /></Sequence>
-    <Sequence from={180} durationInFrames={120}><HeroTitle title="Meet the product" subtitle="Built for the job you do daily" /></Sequence>
-    <Sequence from={300} durationInFrames={120}><CardFan items={["Capture", "Process", "Deliver"]} /></Sequence>
-    <Sequence from={420} durationInFrames={150}><PhoneFrame title="One flow" subtitle="Start to finish, no handoffs" /></Sequence>
-    <Sequence from={570} durationInFrames={90}><CaptionBand title="Flip it on. Done." /></Sequence>
-    <Sequence from={660} durationInFrames={120}><BarRace items={["Manual|40", "CutDirector|85"]} /></Sequence>
-    <Sequence from={780} durationInFrames={120}><QuoteCard title="It gave our team Fridays back." subtitle="A real customer, named with permission" /></Sequence>
-    <Sequence from={900} durationInFrames={90}><CursorTap title="Try it free" /></Sequence>
-    <Sequence from={990} durationInFrames={90}><LogoLockup title="Video CutDirector" subtitle="Brief to QC, directed" /></Sequence>
+    <Sequence from={0} durationInFrames={90}><KineticWords title="Video CutDirector directs your video" /></Sequence>
+    <Sequence from={90} durationInFrames={90}><SplitCompare items={["Static slides", "Directed"]} /></Sequence>
+    <Sequence from={180} durationInFrames={120}><HeroTitle title="Brief in. Film out." subtitle="Video CutDirector for AI agents" /></Sequence>
+    <Sequence from={300} durationInFrames={120}><CardFan items={["72 shots", "18 styles", "5 skills"]} /></Sequence>
+    <Sequence from={420} durationInFrames={150}><PhoneFrame title="Shot plan" subtitle="12 categories, timed to the frame" /></Sequence>
+    <Sequence from={570} durationInFrames={90}><CaptionBand title="Brief. Shot plan. EDL. Render. QC." /></Sequence>
+    <Sequence from={660} durationInFrames={120}><BarRace items={["72 shot recipes|72", "24 Remotion components|24"]} /></Sequence>
+    <Sequence from={780} durationInFrames={120}><ChecklistBuild items={["Claude Code and Codex", "Cursor and Muse", "Any coding agent"]} /></Sequence>
+    <Sequence from={900} durationInFrames={90}><CursorTap title="Clone the repo" /></Sequence>
+    <Sequence from={990} durationInFrames={90}><LogoLockup title="Video CutDirector" subtitle="github.com/suyashinfo/video-cutdirector" /></Sequence>
   </AbsoluteFill>
 );
 
